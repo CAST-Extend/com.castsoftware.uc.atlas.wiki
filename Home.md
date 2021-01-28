@@ -2,7 +2,7 @@
 
 ## Introduction 
 
-The Atlas Platform is a project whose ambition is to industrialize the actions on Imaging by offering a user-friendly interface for _Demeter_ and _Artemis_
+The Atlas Platform is a project whose ambition is to industrialize the actions on Imaging by offering a user-friendly interface for _Demeter_ and _Artemis_.  
 It regroups for the moment the following extensions : 
 - [Demeter : Intelligence for Imaging ](https://github.com/CAST-Extend/com.castsoftware.uc.demeter/wiki)
 - [Artemis : Automatic Framework Detector ](https://github.com/CAST-Extend/com.castsoftware.uc.artemis/wiki)
