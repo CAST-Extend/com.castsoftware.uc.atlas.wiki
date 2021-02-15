@@ -41,12 +41,16 @@ To detect if a piece of code is a frameworks or not the detector will follow the
 Then when the different options are set.
 Choose the language of the detection ( Please refer to the Language Detection Support on the first page of the wiki for more details)
 
-You can now launch the detection.
+You can now launch the detection.  
+⚠️ The detection can take between few minutes, and up to few hours on very large application and if the online detection is activated.
 
 Example of detection on a Cobol application:
 ![Detection results](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.atlas/master/doc/enrichment/ArtemisResults.png)
 
+The frameworks discovered will be flagged and automatically extracted to their category, if the Demeter extension is present.
 
+You can now start reviewing the different frameworks on the next section.
+Please refer to the "Review framework discovery" section.
 
 
 
