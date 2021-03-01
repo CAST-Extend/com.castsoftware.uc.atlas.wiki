@@ -50,7 +50,7 @@ Open a command prompt in the Atlas directory and run `.\run.bat`
   - `npm install`
 - To launch the server, you can now execute in the same console `npm run start`
 
-## How to use the plateform
+## How to use the platform
 
 You can find on this Wiki different section on how to use this extension.
 More documentation will follow soon.
@@ -90,4 +90,4 @@ None
 ## Contributing to the project 
 
 Any help or recommendations regarding this project will be welcome and appreciated.
-Feel free to get in touch with me on Github!
+Feel free to get in touch with me on GitHub!
