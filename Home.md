@@ -2,7 +2,7 @@
 
 ## Introduction 
 
-The Atlas Platform is a project whose ambition is to industrialize the actions on Imaging by offering a user-friendly interface for _Demeter_ ,_Artemis_ and _Paris_.  
+The Atlas Platform is a project whose ambition is to industrialize the actions on Imaging by offering a user-friendly interface for _Demeter_, _Artemis_ and _Paris_.  
 It regroups for the moment the following extensions : 
 - [Demeter : Intelligence for Imaging ](https://github.com/CAST-Extend/com.castsoftware.uc.demeter/wiki)
 - [Artemis : Automatic Framework Detector ](https://github.com/CAST-Extend/com.castsoftware.uc.artemis/wiki)
@@ -18,8 +18,7 @@ Please refer to the Installation section of this wiki
 💡 You can find the newer version of these extensions in the `extension/` folder once the zip is extracted.
 
 ### Install the Atlas platform
-Run Atlas.exe and choose the folder where you want Atlas to be extracted.
-Once the operation is done, navigate to the folder: 
+To  install the Atlas platform please refer to the associated wiki page [Install the extension](https://github.com/CAST-Extend/com.castsoftware.uc.atlas/wiki/Install-the-extension)
 
 #### What's in my installation package ?
 - The atlas application
@@ -29,21 +28,6 @@ Once the operation is done, navigate to the folder:
 - A copy of the GNU LGPL 3 in the license folder/
 - The launch script `run.bat`
 
-#### Install Node.js 
-
-- Install Node.js on your machine, using the node-v14.15.4-x64.msi installer.  
-Follow the different steps of the wizard.
-
-## Launch the Atlas platform
-**Automatic**  
-Open a command prompt in the Atlas directory and run `.\install.bat`.
-It will automatically install Atlas as a windows service.
-
-**Manual operations**
-- Open a command prompt ( or Powershell ) in the `server/` folder
-- Execute the two following command :
-  - `npm install`
-- To launch the server, you can now execute in the same console `npm run start`
 
 ## How to use the platform
 
