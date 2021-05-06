@@ -32,3 +32,20 @@ Go to the extensions/ folder in the Atlas directory. Are now displayed 3 subfold
 * ArtemisWorkspace containing **artemis-extension-X.X.X.jar**_ with X.X.X the name of the current version_
 * DemeterWorkspace containing **demeter-extension-X.X.X.jar** _ with X.X.X the name of the current version_
 * Paris containing ** Paris-X.X.X.jar**  _ with X.X.X the name of the current version_
+
+Copy **all ** the .jar files to your neo4j plugin folder ( located under %Imaging system path%/neo4j/plugins )
+
+Restart you Neo4j service to apply the modifications ( The service is named _CAST Imaging - Neo4j Graph Database_ )
+
+
+### Configure the extensions
+
+Once the extensions installed go back to the Atlas Platform now running on [localhost:3000/atlas/main](localhost:3000/atlas/main)
+Log into the Neo4j Database with the default Imaging credentials for Neo4j.
+
+Go to the Administration panel of Atlas ( Cog icon on the side navigation bar ), navigate to the **Artemis parameter tab**
+and under the _Configuration of Artemis_ section, replace the **Path to the Artemis workspace** by the path of the **ArtemisWorkspace** on your machine (This workspace is under the extension/ in the deployed Atlas folder). And click on Update the workspace. A message confirming the success of the operation should appear.
+
+**Optional**: Load the frameworks already detected in **Load a new Framework Configuration** by selecting the **framework_X_XXXX.zip** in the updates/ folder of Atlas ( X_XXXX.zip being a timestamp, it varies depending on the releases ). Click on **Load Configuration** , "Done" should be displayed if the operation is a success.
+
+
