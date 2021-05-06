@@ -2,7 +2,7 @@
 
 ## Introduction 
 
-The Atlas Platform is a project whose ambition is to industrialize the actions on Imaging by offering a user-friendly interface for _Demeter_ and _Artemis_.  
+The Atlas Platform is a project whose ambition is to industrialize the actions on Imaging by offering a user-friendly interface for _Demeter_ ,_Artemis_ and _Paris_.  
 It regroups for the moment the following extensions : 
 - [Demeter : Intelligence for Imaging ](https://github.com/CAST-Extend/com.castsoftware.uc.demeter/wiki)
 - [Artemis : Automatic Framework Detector ](https://github.com/CAST-Extend/com.castsoftware.uc.artemis/wiki)
@@ -13,12 +13,7 @@ This extension was tested on CAST Imaging 2.0 & 2.1.0.
 It necessitates the version 4.0 or superior of the Neo4j database 
 
 ## How to install the extension
-
-### Install Demeter & Artemis
-Make sure you've already installed _Demeter_ and _Artemis_. 
-If you need more information on how to install them, please check these links: 
-- [How to install Demeter](https://github.com/CAST-Extend/com.castsoftware.uc.demeter/wiki/Install-the-extension)
-- [How to install Artemis](https://github.com/CAST-Extend/com.castsoftware.uc.artemis/wiki/Install-the-extension)
+Please refer to the Installation section of this wiki
 
 💡 You can find the newer version of these extensions in the `extension/` folder once the zip is extracted.
 
@@ -41,12 +36,12 @@ Follow the different steps of the wizard.
 
 ## Launch the Atlas platform
 **Automatic**  
-Open a command prompt in the Atlas directory and run `.\run.bat`
+Open a command prompt in the Atlas directory and run `.\install.bat`.
+It will automatically install Atlas as a windows service.
 
 **Manual operations**
 - Open a command prompt ( or Powershell ) in the `server/` folder
 - Execute the two following command :
-  - `npm install -g module-alias`
   - `npm install`
 - To launch the server, you can now execute in the same console `npm run start`
 
@@ -61,11 +56,20 @@ None
 ## Roadmap
 
 ### Future releases
-- Atlas installer & service deployer
-- Better API binding 
 - Documentation: Accelerate application refactoring with Atlas
 
 ## Release Notes
+### Version 2.2.0
+#### What's new ?
+- Transactions tuning, find and filter the transaction that you want to keep
+- Application breakdown : explore your application with a breakdown of the artifacts to choose what part of it to extract
+  ( Available for Java, C#/.Net and Cobol ) 
+- Better review of the configuration detected by Artemis
+- Export and import the frameworks discovered
+- Bug fixing
+- Better API binding 
+
+
 ### Version 2.1.0
 #### What's new ?
 - Automatically choose where to regroup the different Artemis findings with the Assistants 
